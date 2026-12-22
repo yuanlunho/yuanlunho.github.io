@@ -19,8 +19,8 @@ a.card:active{background:#e8f0f7}
 .m{padding-left:38px;color:#2563eb;font-size:14px;margin-top:6px}
 .rec{align-self:flex-start;background:linear-gradient(135deg,#f6c453,#e8a317);color:#5b3a00;font-size:13px;font-weight:700;letter-spacing:1px;padding:5px 10px;border-radius:999px;flex:none;box-shadow:0 1px 3px rgba(232,163,23,.45);white-space:nowrap}
 
-body::before{background:radial-gradient(circle at 12% 10%,rgba(251,191,36,.55),transparent 42%),radial-gradient(circle at 90% 16%,rgba(185,28,28,.45),transparent 44%),radial-gradient(circle at 10% 84%,rgba(234,88,12,.45),transparent 42%),linear-gradient(180deg,#1e293b,#7c2d12 55%,#451a03)!important}
-header{background:rgba(69,26,3,.85)!important}
+body::before{background:radial-gradient(circle at 12% 10%,rgba(251,191,36,.55),transparent 42%),radial-gradient(circle at 90% 16%,rgba(20,184,166,.45),transparent 44%),radial-gradient(circle at 10% 84%,rgba(56,189,248,.40),transparent 42%),linear-gradient(180deg,#0f172a,#134e4a 55%,#042f2e)!important}
+header{background:rgba(4,47,46,.88)!important}
 #snow{position:fixed;inset:0;pointer-events:none;z-index:0}
 .tangyuan{position:fixed;bottom:0;left:0;right:0;font-size:34px;letter-spacing:18px;text-align:center;pointer-events:none;z-index:4;opacity:.95}
 .dzlabel{position:fixed;top:14px;right:16px;z-index:6;background:rgba(185,28,28,.92);color:#fff;font-weight:800;padding:6px 12px;border-radius:999px;pointer-events:none;box-shadow:0 4px 14px rgba(0,0,0,.3)}
@@ -42,6 +42,6 @@ footer{text-align:right;padding:6px 22px 28px;color:#5b6b7a;font-size:14px;max-w
 <a class="card" href="https://pse.is/a2hd9v"><div style="flex:1"><div class="t">靠牆深蹲助降血壓？研究：每周做3次降幅最明顯　專家揭限制</div><div class="m">健康醫療網　pse.is/a2hd9v</div></div></a>
 <a class="card" href="https://pse.is/a2hdds"><div style="flex:1"><div class="cat">▍旅遊休閒</div><div class="t">i-dle舒華的家鄉美食地圖！搭機捷逛中壢夜市 吃小吃、玩彈珠台重拾童趣</div><div class="m">聯合新聞網　pse.is/a2hdds</div></div><div class="rec">★ 本日推薦</div></a>
 </main>
-<canvas id="snow"></canvas><div class="dzlabel">冬至・吃湯圓</div><div class="tangyuan">🍡♨️🍲♨️🍡</div><script>const c=document.getElementById("snow"),x=c.getContext("2d");let W,H,F=[];function rs(){W=c.width=innerWidth;H=c.height=innerHeight}rs();addEventListener("resize",rs);for(let i=0;i<120;i++)F.push({x:Math.random()*innerWidth,y:Math.random()*innerHeight,r:2+Math.random()*5,s:.3+Math.random()*.9,o:Math.random()*6.28});(function loop(t){x.clearRect(0,0,W,H);F.forEach(f=>{f.y-=f.s;f.x+=Math.sin(t/800+f.o)*.6;if(f.y<-8){f.y=H+8;f.x=Math.random()*W}x.fillStyle="rgba(255,244,214,.85)";x.beginPath();x.arc(f.x,f.y,f.r,0,6.29);x.fill()});requestAnimationFrame(loop)})(0);</script>
+<canvas id="snow"></canvas><div class="dzlabel">冬至・吃湯圓</div><div class="tangyuan">🍡♨️🍲♨️🍡</div><script>const c=document.getElementById("snow"),x=c.getContext("2d");let W,H,F=[];function rs(){W=c.width=innerWidth;H=c.height=innerHeight}rs();addEventListener("resize",rs);for(let i=0;i<120;i++)F.push({x:Math.random()*innerWidth,y:Math.random()*innerHeight,r:2+Math.random()*5,s:.3+Math.random()*.9,o:Math.random()*6.28});(function loop(t){x.clearRect(0,0,W,H);F.forEach(f=>{f.y-=f.s;f.x+=Math.sin(t/800+f.o)*.6;if(f.y<-8){f.y=H+8;f.x=Math.random()*W}x.fillStyle=f.o>4.2?"rgba(220,38,38,.9)":"rgba(255,255,255,.92)";x.beginPath();x.arc(f.x,f.y,f.r,0,6.29);x.fill()});requestAnimationFrame(loop)})(0);</script>
 <footer>都市更新及住宅發展處</footer>
 </body></html>

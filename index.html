@@ -50,11 +50,14 @@ footer{position:absolute;right:16px;bottom:12px;text-align:right;color:#12324a;f
 (function(){
 var btn=document.getElementById("musicBtn"),box=null;
 btn.textContent="🎵 All I Want for Christmas";
+function startMusic(){ if(!box) btn.onclick(); }
+document.addEventListener("touchstart",function(e){ if(e.target!==btn) startMusic(); },{once:true});
+document.addEventListener("click",function(e){ if(e.target!==btn) startMusic(); },{once:true});
 btn.onclick=function(){
   if(box){box.remove();box=null;btn.textContent="🎵 All I Want for Christmas";return;}
   box=document.createElement("div");
-  box.style.cssText="position:fixed;left:12px;bottom:12px;z-index:5;width:220px;max-width:62vw;border-radius:12px;overflow:hidden;box-shadow:0 8px 24px rgba(0,0,0,.45);background:#000";
-  box.innerHTML='<iframe width="220" height="124" src="https://www.youtube.com/embed/yXQViqx6GMY?autoplay=1&loop=1&playlist=yXQViqx6GMY&rel=0" title="Mariah Carey - All I Want For Christmas Is You (Official Video)" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>';
+  box.style.cssText="position:fixed;left:12px;bottom:12px;z-index:5;width:168px;max-width:48vw;border-radius:12px;overflow:hidden;box-shadow:0 8px 24px rgba(0,0,0,.45);background:#000";
+  box.innerHTML='<iframe width="168" height="95" src="https://www.youtube.com/embed/yXQViqx6GMY?autoplay=1&loop=1&playlist=yXQViqx6GMY&rel=0" title="Mariah Carey - All I Want For Christmas Is You (Official Video)" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>';
   document.body.appendChild(box);
   btn.textContent="⏸ 停止配樂";
 };
